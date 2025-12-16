@@ -1,4 +1,4 @@
 # nitya-ddemo
 This is my first Repositary.
 <br>
-Author-Nitya Gopal
+Author-Nitya Gopal Mitra
